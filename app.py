@@ -1600,9 +1600,14 @@ class AccountGenerator:
                 _emit(f"[RATE-LIMIT] {msg_cd}")
                 return []
 
-        # Pre-warm version config once before parallel workers start
-        try:
-            fetch_version_config(region)
+# Pre-warm version config once before parallel workers start
+try:
+    fetch_version_config(region)
+except Exception:
+    pass
+
+
+# -*- coding: utf-8 -*-
 
 
 
